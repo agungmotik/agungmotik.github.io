@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <!-- Placeholder foto profil. Ganti dengan assets/foto-profil.jpg -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1b1b"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".5" cy=".3" r=".6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#202020"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#light)"/>
+  <!-- Bahu & jas -->
+  <path d="M110 1000 C120 800 200 735 330 700 L400 760 L470 700 C600 735 680 800 690 1000 Z" fill="url(#suit)"/>
+  <!-- Kemeja -->
+  <path d="M345 705 L400 760 L455 705 L430 690 L400 720 L370 690 Z" fill="#d9d9d9"/>
+  <path d="M400 760 L386 785 L400 1000 L414 785 Z" fill="#0e0e0e"/>
+  <!-- Kerah jas -->
+  <path d="M330 700 L400 870 L360 760 Z" fill="#2a2a2a"/>
+  <path d="M470 700 L400 870 L440 760 Z" fill="#2a2a2a"/>
+  <!-- Leher & kepala -->
+  <rect x="360" y="600" width="80" height="110" rx="30" fill="#2b2b2b"/>
+  <ellipse cx="400" cy="480" rx="118" ry="145" fill="#303030"/>
+  <!-- Tanda teknis -->
+  <g stroke="#f5b800" stroke-width="3" fill="none">
+    <path d="M40 40 h50 M40 40 v50"/>
+    <path d="M760 40 h-50 M760 40 v50"/>
+    <path d="M40 960 h50 M40 960 v-50"/>
+    <path d="M760 960 h-50 M760 960 v-50"/>
+  </g>
+  <g font-family="monospace" fill="#8d8d8d" font-size="22" letter-spacing="4" text-anchor="middle">
+    <text x="400" y="200" fill="#f5b800">FOTO PROFIL</text>
+    <text x="400" y="236" font-size="18">assets/foto-profil.jpg</text>
+  </g>
+</svg>

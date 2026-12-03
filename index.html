@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agung Motik Pratikno Pribadi, S.T. — Civil Engineer</title>
+  <meta name="description" content="Portofolio Agung Motik Pratikno Pribadi, S.T. — Civil Engineer, bangunan gedung dan jalan raya, Banjarbaru, Kalimantan Selatan." />
+  <meta name="theme-color" content="#070707" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+  <div class="progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =============================== NAVBAR =============================== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#profil" class="nav__logo">
+        <span class="nav__mark" data-bind="initials">AMP</span>
+        <span class="nav__role mono">Civil Engineer</span>
+      </a>
+      <nav class="nav__menu" id="navMenu" aria-label="Navigasi utama">
+        <a href="#overview" class="nav__link"><span class="mono">00</span>Overview</a>
+        <a href="#pengalaman" class="nav__link"><span class="mono">01</span>Pengalaman</a>
+        <a href="#pendidikan" class="nav__link"><span class="mono">02</span>Pendidikan</a>
+        <a href="#sertifikasi" class="nav__link"><span class="mono">03</span>Sertifikasi</a>
+        <a href="#penghargaan" class="nav__link"><span class="mono">04</span>Penghargaan</a>
+        <a href="#keahlian" class="nav__link"><span class="mono">05</span>Keahlian</a>
+        <a href="#kontak" class="nav__link nav__link--cta"><span class="mono">06</span>Kontak</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================================ HERO ================================ -->
+    <section class="hero" id="profil">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <div class="hero__badges reveal">
+            <span class="badge badge--solid" data-bind="focus">Civil Focus</span>
+            <span class="badge" data-bind="title">Civil Engineer</span>
+            <span class="badge badge--ghost mono">DWG—01 / PROFIL</span>
+          </div>
+
+          <h1 class="hero__name" id="heroName" aria-label="Agung Motik Pratikno Pribadi, S.T."></h1>
+
+          <p class="hero__summary reveal" data-bind="summary"></p>
+
+          <ul class="hero__specialties reveal" id="heroSpecialties" aria-label="Bidang fokus"></ul>
+
+          <div class="hero__actions reveal">
+            <a href="#kontak" class="btn btn--accent">Hubungi Saya <span aria-hidden="true">→</span></a>
+            <button type="button" class="btn btn--line" data-open="experience-all">Lihat Pengalaman</button>
+          </div>
+        </div>
+
+        <figure class="portrait reveal">
+          <div class="portrait__frame">
+            <div class="portrait__photo">
+              <img id="profilePhoto" alt="Foto profil Agung Motik Pratikno Pribadi" width="800" height="1000" />
+            </div>
+            <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+            <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+            <span class="portrait__tag mono">FIG. 01 — PORTRAIT</span>
+          </div>
+          <figcaption class="portrait__caption mono">
+            <span data-bind="degree">Sarjana Teknik Sipil</span>
+            <span data-bind="city">Banjarbaru</span>
+          </figcaption>
+          <span class="portrait__vertical mono" aria-hidden="true">CIVIL ENGINEER · BUILDING · ROAD · CIVIL ENGINEER</span>
+        </figure>
+      </div>
+
+      <!-- Title block ala gambar teknik -->
+      <div class="container">
+        <dl class="titleblock reveal" id="titleBlock"></dl>
+      </div>
+    </section>
+
+    <!-- =============================== MARQUEE ============================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee"></div>
+    </div>
+
+    <!-- ============================== OVERVIEW ============================== -->
+    <section class="section" id="overview">
+      <div class="container">
+        <header class="shead reveal">
+          <span class="shead__index mono">00 / OVERVIEW</span>
+          <h2 class="shead__title">Rekap <span class="accent">Karier</span></h2>
+          <p class="shead__desc">Ringkasan perjalanan profesional saya. Klik setiap angka untuk melihat rinciannya.</p>
+        </header>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- ============================= PENGALAMAN ============================= -->
+    <section class="section" id="pengalaman">
+      <div class="container">
+        <header class="shead shead--row reveal">
+          <div>
+            <span class="shead__index mono">01 / EXPERIENCE</span>
+            <h2 class="shead__title">Pengalaman</h2>
+          </div>
+          <button type="button" class="btn btn--line btn--sm" data-open="experience-all">Rincian Lengkap ↗</button>
+        </header>
+        <div class="chips reveal" id="expFilters" role="tablist" aria-label="Filter pengalaman"></div>
+        <ol class="exp" id="expList"></ol>
+      </div>
+    </section>
+
+    <!-- ============================= PENDIDIKAN ============================= -->
+    <section class="section" id="pendidikan">
+      <div class="container">
+        <header class="shead shead--row reveal">
+          <div>
+            <span class="shead__index mono">02 / EDUCATION</span>
+            <h2 class="shead__title">Pendidikan</h2>
+          </div>
+        </header>
+        <div id="eduList"></div>
+      </div>
+    </section>
+
+    <!-- ============================= SERTIFIKASI ============================ -->
+    <section class="section" id="sertifikasi">
+      <div class="container">
+        <header class="shead shead--row reveal">
+          <div>
+            <span class="shead__index mono">03 / CERTIFICATION</span>
+            <h2 class="shead__title">Sertifikasi</h2>
+          </div>
+          <button type="button" class="btn btn--line btn--sm" data-open="cert-all">Rincian Lengkap ↗</button>
+        </header>
+        <div class="cards cards--2" id="certList"></div>
+      </div>
+    </section>
+
+    <!-- ============================= PENGHARGAAN ============================ -->
+    <section class="section" id="penghargaan">
+      <div class="container">
+        <header class="shead shead--row reveal">
+          <div>
+            <span class="shead__index mono">04 / AWARDS</span>
+            <h2 class="shead__title">Penghargaan</h2>
+          </div>
+          <button type="button" class="btn btn--line btn--sm" data-open="award-all">Rincian Lengkap ↗</button>
+        </header>
+        <div class="cards cards--3" id="awardList"></div>
+      </div>
+    </section>
+
+    <!-- =============================== KEAHLIAN ============================= -->
+    <section class="section" id="keahlian">
+      <div class="container">
+        <header class="shead shead--row reveal">
+          <div>
+            <span class="shead__index mono">05 / SKILLS</span>
+            <h2 class="shead__title">Keahlian</h2>
+          </div>
+          <button type="button" class="btn btn--line btn--sm" data-open="skill-all">Rincian Lengkap ↗</button>
+        </header>
+
+        <div class="skills">
+          <div class="skills__group">
+            <h3 class="label reveal">Aplikasi / Software</h3>
+            <div class="tiles" id="softwareList"></div>
+          </div>
+          <div class="skills__group">
+            <h3 class="label reveal">Soft Skills</h3>
+            <div class="tiles tiles--soft" id="softList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================ KONTAK ============================== -->
+    <section class="section section--contact" id="kontak">
+      <div class="container">
+        <header class="shead reveal">
+          <span class="shead__index mono">06 / CONTACT</span>
+          <h2 class="shead__title shead__title--xl">Mari <span class="accent">Bekerja</span><br />Sama.</h2>
+          <p class="shead__desc">Terbuka untuk peluang kerja, proyek konstruksi, dan kolaborasi. Klik salah satu kanal untuk detail dan aksi cepat.</p>
+        </header>
+
+        <div class="contact">
+          <div class="channels" id="channelList"></div>
+
+          <form class="qform reveal" id="quickForm" novalidate>
+            <p class="label">Pesan Cepat</p>
+            <div class="field">
+              <input type="text" id="qName" name="name" placeholder=" " required autocomplete="name" />
+              <label for="qName">Nama Anda</label>
+            </div>
+            <div class="field">
+              <textarea id="qMsg" name="message" rows="4" placeholder=" " required></textarea>
+              <label for="qMsg">Pesan</label>
+            </div>
+            <div class="qform__actions">
+              <button type="submit" class="btn btn--accent" data-via="whatsapp">Kirim via WhatsApp</button>
+              <button type="submit" class="btn btn--line" data-via="email">Kirim via E-mail</button>
+            </div>
+            <p class="qform__note" id="qNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__name" data-bind="name">Agung Motik Pratikno Pribadi, S.T.</p>
+      <p class="mono">© <span id="year"></span> · CIVIL ENGINEER · BANJARBARU</p>
+      <a href="#profil" class="footer__top mono">KE ATAS ↑</a>
+    </div>
+  </footer>
+
+  <!-- ================================ MODAL =============================== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <div class="modal__bar">
+        <button type="button" class="modal__back mono" id="modalBack" hidden>← Kembali</button>
+        <span class="modal__eyebrow mono" id="modalEyebrow"></span>
+        <button type="button" class="modal__close" data-close aria-label="Tutup (Esc)">
+          <span></span><span></span>
+        </button>
+      </div>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
