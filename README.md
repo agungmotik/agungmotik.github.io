@@ -2,6 +2,8 @@
 
 Website portofolio pribadi (Civil Engineer) — HTML, CSS, dan JavaScript murni, tanpa framework.
 
+**Live:** https://agungmotik.github.io/
+
 ## Mengubah isi
 Semua konten ada di `js/data.js`. Edit, simpan, lalu unggah ulang.
 
