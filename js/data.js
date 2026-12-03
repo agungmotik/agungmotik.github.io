@@ -93,8 +93,7 @@ const PORTFOLIO = {
         code: "IN",
         value: "Agung Motik Pratikno Pribadi, S.T",
         copy: "Agung Motik Pratikno Pribadi, S.T",
-        // Ganti dengan URL profil LinkedIn Anda, mis. "https://www.linkedin.com/in/username/"
-        url: "https://www.linkedin.com/search/results/all/?keywords=Agung%20Motik%20Pratikno%20Pribadi",
+        url: "https://www.linkedin.com/in/agung-motik-pratikno-pribadi/",
         action: "Buka LinkedIn",
         note: "Profil profesional dan riwayat karier.",
       },
