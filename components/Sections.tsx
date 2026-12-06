@@ -4,7 +4,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { profil, statistik, proyek, layanan } from "@/data/profil";
+import { profil, statistik, proyek, layanan, foto, pengalaman, pendidikan, sertifikat, penghargaan, software } from "@/data/profil";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -82,6 +82,8 @@ export default function Sections() {
           <p className="mb-4 text-xs uppercase tracking-[0.4em] text-[#ff5a1f]">Tentang saya</p>
           <h2 className="font-display text-6xl leading-[0.9] md:text-8xl">{profil.nama}</h2>
           <p className="mt-4 text-sm uppercase tracking-widest opacity-60">{profil.lokasi}</p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={foto} alt={`Foto ${profil.nama}`} width={800} height={1000} className="mt-8 aspect-[4/5] w-full max-w-xs rounded-3xl border-2 border-[#14110f] object-cover" style={{ objectPosition: "50% 22%" }} />
         </div>
         <div className="muncul flex flex-col justify-end gap-8">
           <p className="text-2xl leading-snug md:text-3xl">{profil.ringkas}</p>
@@ -136,6 +138,57 @@ export default function Sections() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
+
+      {/* PERJALANAN */}
+      <section id="pengalaman" className="mx-auto max-w-7xl px-6 py-28 md:px-12">
+        <p className="muncul mb-3 text-xs uppercase tracking-[0.4em] text-[#ff5a1f]">Pengalaman</p>
+        <h2 className="muncul mb-14 font-display text-6xl md:text-8xl">PERJALANAN KARIER</h2>
+        <div className="grid gap-16 md:grid-cols-[1.4fr_1fr]">
+          <ol className="border-l-2 border-[#14110f]">
+            {pengalaman.map((e) => (
+              <li key={e.posisi} className="muncul relative pb-8 pl-8">
+                <span className="absolute -left-[7px] top-2 h-3 w-3 rounded-full bg-[#ff5a1f]" />
+                <p className="text-xs uppercase tracking-widest opacity-60">{e.waktu} · {e.jenis}</p>
+                <h3 className="mt-1 text-xl font-semibold">{e.posisi}</h3>
+                <p className="text-sm opacity-70">{e.org}</p>
+              </li>
+            ))}
+          </ol>
+          <div className="flex flex-col gap-10">
+            <div className="muncul">
+              <h3 className="mb-3 font-display text-3xl">PENDIDIKAN</h3>
+              <p className="font-semibold">{pendidikan.gelar}</p>
+              <p className="text-sm opacity-70">{pendidikan.kampus} · {pendidikan.waktu}</p>
+            </div>
+            <div className="muncul">
+              <h3 className="mb-3 font-display text-3xl">SERTIFIKASI</h3>
+              {sertifikat.map((c) => (
+                <div key={c.nama} className="mb-3">
+                  <p className="font-semibold">{c.nama}</p>
+                  <p className="text-sm opacity-70">Terbit {c.terbit} · berlaku s.d. {c.berlaku}</p>
+                </div>
+              ))}
+            </div>
+            <div className="muncul">
+              <h3 className="mb-3 font-display text-3xl">PENGHARGAAN</h3>
+              {penghargaan.map((a) => (
+                <div key={a.judul} className="mb-3">
+                  <p className="font-semibold">{a.judul}</p>
+                  <p className="text-sm opacity-70">{a.penyelenggara} · {a.tahun}</p>
+                </div>
+              ))}
+            </div>
+            <div className="muncul">
+              <h3 className="mb-3 font-display text-3xl">SOFTWARE</h3>
+              <div className="flex flex-wrap gap-2">
+                {software.map((sw) => (
+                  <span key={sw} className="rounded-full border-2 border-[#14110f] px-4 py-1 text-sm font-semibold">{sw}</span>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

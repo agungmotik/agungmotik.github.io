@@ -95,3 +95,38 @@ export const layanan = [
     isi: "Gambar kerja AutoCAD, model 3D SketchUp, dan analisis struktur dengan SAP2000.",
   },
 ];
+
+// Foto profil: simpan di folder public/ (rasio potret 4:5 disarankan)
+export const foto = "/foto-profil.jpg";
+
+export const pengalaman = [
+  { posisi: "Manajer Pelaksana Bangunan", org: "CV. Naufal Libra Jaya", waktu: "Agu – Des 2025", jenis: "Profesional" },
+  { posisi: "Drafter", org: "CV Neo TC", waktu: "Feb – Mei 2025", jenis: "Profesional" },
+  { posisi: "Pengawas Lapangan", org: "CV. Naufal Libra Jaya", waktu: "Jun – Des 2024", jenis: "Profesional" },
+  { posisi: "Staff Pengadaan Sarana dan Prasarana", org: "Dinas PUPR Kota Banjarbaru — Bidang SDA", waktu: "Mar – Mei 2024", jenis: "Profesional" },
+  { posisi: "Tim MK Pengawasan Bangunan Lapas Kelas III Batulicin", org: "Manajemen Konstruksi", waktu: "Mar – Des 2023", jenis: "Proyek" },
+  { posisi: "Tim Penyusun ASB & HSPK Kabupaten Banjar", org: "Pemerintah Kabupaten Banjar", waktu: "2022 – 2023", jenis: "Proyek" },
+  { posisi: "Tim Penyusun RAB Mesjid At-Taqwa", org: "Mesjid At-Taqwa Karang Anyar III, Banjarbaru", waktu: "2022", jenis: "Proyek" },
+  { posisi: "Instruktur Laboratorium Komputasi", org: "Fakultas Teknik, Universitas Lambung Mangkurat", waktu: "2021 – 2023", jenis: "Organisasi" },
+  { posisi: "Tim Penyusun SSH & AHSP Kota Banjarbaru", org: "Pemerintah Kota Banjarbaru", waktu: "2021 – 2023", jenis: "Proyek" },
+  { posisi: "Pengurus Badan Eksekutif Mahasiswa (BEM)", org: "Universitas Lambung Mangkurat", waktu: "2021 – 2022", jenis: "Organisasi" },
+];
+
+export const pendidikan = {
+  gelar: "S1 Teknik Sipil — Sarjana Teknik (S.T.)",
+  kampus: "Universitas Lambung Mangkurat",
+  waktu: "2019 – 2023",
+};
+
+export const sertifikat = [
+  { nama: "SKK Manajer Lapangan Pelaksana Pekerjaan Gedung", terbit: "25 Sep 2024", berlaku: "2029" },
+  { nama: "SKK Pelaksana Pemeliharaan Jalan", terbit: "14 Agu 2023", berlaku: "2028" },
+];
+
+export const penghargaan = [
+  { judul: "Juara 1 — Lomba Nasional Estimasi Biaya Proyek", penyelenggara: "Universitas Lambung Mangkurat", tahun: "2022" },
+  { judul: "Finalis — Lomba Estimasi Biaya Proyek", penyelenggara: "Universitas Lambung Mangkurat", tahun: "2021" },
+  { judul: "Finalis — Lomba Gambar Teknik", penyelenggara: "Politeknik Negeri Malang", tahun: "2021" },
+];
+
+export const software = ["AutoCAD", "SketchUp", "SAP2000", "Microsoft Office"];

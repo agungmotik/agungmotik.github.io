@@ -87,6 +87,7 @@ export default function Hero() {
         </a>
         <div className="hidden gap-8 text-sm uppercase tracking-widest md:flex">
           <a href="#tentang" className="hover:opacity-60">Tentang</a>
+          <a href="#pengalaman" className="hover:opacity-60">Pengalaman</a>
           <a href="#proyek" className="hover:opacity-60">Proyek</a>
           <a href="#layanan" className="hover:opacity-60">Layanan</a>
           <a href="#kontak" className="hover:opacity-60">Kontak</a>
