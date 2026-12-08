@@ -146,5 +146,5 @@ export const dokumen = [
   { file: "fki-ash-shirath-2021", judul: "Sekretaris Biro Usaha Syariah, FKI Ash-Shirath", penerbit: "Fakultas Teknik Universitas Lambung Mangkurat", tahun: "2021", kategori: "Organisasi" },
   { file: "kewirausahaan-adaro-2021", judul: "Program Kewirausahaan Matching Fund ULM & PT Adaro Indonesia (hasil: Baik)", penerbit: "Universitas Lambung Mangkurat & Adaro Foundation", tahun: "2021", kategori: "Kegiatan" },
   { file: "islamic-leadership-training-2020", judul: "Peserta Islamic Leadership Training", penerbit: "LDK UKMM Universitas Lambung Mangkurat", tahun: "2020", kategori: "Kegiatan" },
-  { file: "ayo-mengabdi-lombok", judul: "Peserta Ayo Mengabdi Lombok", penerbit: "Ayo Mengabdi Lombok", tahun: "", kategori: "Kegiatan" },
+  { file: "ayo-mengabdi-lombok-2021", judul: "Peserta Ayo Mengabdi Lombok", penerbit: "Ayo Mengabdi Lombok", tahun: "2021", kategori: "Kegiatan" },
 ];
