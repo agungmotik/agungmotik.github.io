@@ -89,6 +89,7 @@ export default function Hero() {
           <a href="#tentang" className="hover:opacity-60">Tentang</a>
           <a href="#pengalaman" className="hover:opacity-60">Pengalaman</a>
           <a href="#proyek" className="hover:opacity-60">Proyek</a>
+          <a href="#sertifikat" className="hover:opacity-60">Sertifikat</a>
           <a href="#layanan" className="hover:opacity-60">Layanan</a>
           <a href="#kontak" className="hover:opacity-60">Kontak</a>
         </div>

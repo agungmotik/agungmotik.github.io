@@ -1,10 +1,10 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { profil, statistik, proyek, layanan, foto, pengalaman, pendidikan, sertifikat, penghargaan, software } from "@/data/profil";
+import { profil, statistik, proyek, layanan, foto, pengalaman, pendidikan, sertifikat, penghargaan, software, dokumen } from "@/data/profil";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -12,6 +12,8 @@ const marquee = ["PONDASI", "KOLOM", "BALOK", "PELAT", "KUDA-KUDA", "RAB", "SNI"
 
 export default function Sections() {
   const akar = useRef<HTMLDivElement>(null);
+  const [filter, setFilter] = useState("Semua");
+  const kategori = ["Semua", ...Array.from(new Set(dokumen.map((d) => d.kategori)))];
 
   useGSAP(
     () => {
@@ -188,6 +190,50 @@ export default function Sections() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SERTIFIKAT */}
+      <section id="sertifikat" className="bg-[#14110f] px-6 py-28 text-[#f3efe8] md:px-12">
+        <div className="mx-auto max-w-7xl">
+          <p className="muncul mb-3 text-xs uppercase tracking-[0.4em] text-[#ffd23f]">Dokumen</p>
+          <h2 className="muncul mb-8 font-display text-6xl md:text-8xl">SERTIFIKAT &amp; PIAGAM</h2>
+          <div className="mb-10 flex flex-wrap gap-2">
+            {kategori.map((k) => (
+              <button
+                key={k}
+                type="button"
+                onClick={() => setFilter(k)}
+                className={`rounded-full border-2 border-[#f3efe8] px-4 py-1 text-sm font-semibold transition-colors ${filter === k ? "bg-[#f3efe8] text-[#14110f]" : "hover:bg-[#f3efe8]/10"}`}
+              >
+                {k}
+              </button>
+            ))}
+          </div>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {dokumen
+              .filter((d) => filter === "Semua" || d.kategori === filter)
+              .map((d) => (
+                <a
+                  key={d.file}
+                  href={`/sertifikat/${d.file}.pdf`}
+                  target="_blank"
+                  rel="noopener"
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-white/15 bg-white/5 transition-colors hover:border-[#ffd23f]"
+                >
+                  <div className="flex aspect-[4/3] items-center justify-center overflow-hidden bg-white/90 p-3">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={`/sertifikat/${d.file}.jpg`} alt={d.judul} loading="lazy" className="max-h-full max-w-full object-contain transition-transform duration-500 group-hover:scale-105" />
+                  </div>
+                  <div className="flex flex-1 flex-col gap-1 p-5">
+                    <p className="text-xs uppercase tracking-widest text-[#ffd23f]">{d.kategori}{d.tahun && ` · ${d.tahun}`}</p>
+                    <h3 className="font-semibold leading-snug">{d.judul}</h3>
+                    <p className="text-sm opacity-60">{d.penerbit}</p>
+                    <p className="mt-auto pt-3 text-sm font-semibold opacity-80 group-hover:text-[#ffd23f]">Lihat PDF →</p>
+                  </div>
+                </a>
+              ))}
           </div>
         </div>
       </section>

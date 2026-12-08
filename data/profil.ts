@@ -47,7 +47,7 @@ export const statistik = [
   { angka: "10", label: "Pengalaman & proyek" },
   { angka: "2", label: "SKK konstruksi" },
   { angka: "3", label: "Penghargaan lomba" },
-  { angka: "4", label: "Software teknik" },
+  { angka: "13", label: "Sertifikat & piagam" },
 ];
 
 export const proyek = [
@@ -124,9 +124,27 @@ export const sertifikat = [
 ];
 
 export const penghargaan = [
-  { judul: "Juara 1 — Lomba Nasional Estimasi Biaya Proyek", penyelenggara: "Universitas Lambung Mangkurat", tahun: "2022" },
+  { judul: "Juara 1 — Lomba Nasional Estimasi Biaya Proyek (ESBIPRO Civilphoria)", penyelenggara: "HMS Sipil Universitas Lambung Mangkurat", tahun: "2022" },
   { judul: "Finalis — Lomba Estimasi Biaya Proyek", penyelenggara: "Universitas Lambung Mangkurat", tahun: "2021" },
-  { judul: "Finalis — Lomba Gambar Teknik", penyelenggara: "Politeknik Negeri Malang", tahun: "2021" },
+  { judul: "Finalis — Lomba Gambar Teknik (Student Day of Civil Engineering 16)", penyelenggara: "Politeknik Negeri Malang", tahun: "2021" },
 ];
 
 export const software = ["AutoCAD", "SketchUp", "SAP2000", "Microsoft Office"];
+
+// Sertifikat & piagam: file PDF dan gambar pratinjau (JPG) ada di public/sertifikat/
+// kategori: "Keahlian" | "Prestasi" | "Pemateri" | "Organisasi" | "Kegiatan"
+export const dokumen = [
+  { file: "pelatihan-bim-modeller-2022", judul: "Pelatihan Building Information Modelling (BIM) Modeller", penerbit: "Balai Jasa Konstruksi Wilayah V Banjarmasin, Kementerian PUPR", tahun: "2022", kategori: "Keahlian" },
+  { file: "webinar-uu-keinsinyuran-2024", judul: "Webinar UU Keinsinyuran #4 (5 poin PKB PII)", penerbit: "Persatuan Insinyur Indonesia (PII)", tahun: "2024", kategori: "Keahlian" },
+  { file: "plaxis-v20-2021", judul: "Geotechnical Engineering with Plaxis V20 2D", penerbit: "Anak Teknik Indonesia", tahun: "2021", kategori: "Keahlian" },
+  { file: "juara-1-esbipro-2022", judul: "Juara 1 Lomba Nasional ESBIPRO Civilphoria Competition", penerbit: "Himpunan Mahasiswa Sipil Universitas Lambung Mangkurat", tahun: "2022", kategori: "Prestasi" },
+  { file: "finalis-lomba-gambar-teknik-2021", judul: "Finalis Lomba Gambar Teknik Student Day of Civil Engineering 16", penerbit: "Politeknik Negeri Malang", tahun: "2021", kategori: "Prestasi" },
+  { file: "pemateri-sap2000-2022", judul: "Pemateri Pelatihan Bangunan Bertingkat dengan Metode Elemen Hingga (SAP2000)", penerbit: "Laboratorium Komputasi FT ULM & Engineering Software Club", tahun: "2022", kategori: "Pemateri" },
+  { file: "pemateri-autocad-2021", judul: "Pemateri Kursus Perencanaan Gambar 2D Dibantu Komputer (AutoCAD)", penerbit: "Laboratorium Komputasi FT ULM", tahun: "2021", kategori: "Pemateri" },
+  { file: "bem-ulm-2021", judul: "Anggota Divisi Jaringan Eksternal, BEM Kabinet Harmoni Cita", penerbit: "Badan Eksekutif Mahasiswa Universitas Lambung Mangkurat", tahun: "2021", kategori: "Organisasi" },
+  { file: "hms-ulm-2021", judul: "Anggota Divisi 6, Himpunan Mahasiswa Sipil", penerbit: "Fakultas Teknik Universitas Lambung Mangkurat", tahun: "2021", kategori: "Organisasi" },
+  { file: "fki-ash-shirath-2021", judul: "Sekretaris Biro Usaha Syariah, FKI Ash-Shirath", penerbit: "Fakultas Teknik Universitas Lambung Mangkurat", tahun: "2021", kategori: "Organisasi" },
+  { file: "kewirausahaan-adaro-2021", judul: "Program Kewirausahaan Matching Fund ULM & PT Adaro Indonesia (hasil: Baik)", penerbit: "Universitas Lambung Mangkurat & Adaro Foundation", tahun: "2021", kategori: "Kegiatan" },
+  { file: "islamic-leadership-training-2020", judul: "Peserta Islamic Leadership Training", penerbit: "LDK UKMM Universitas Lambung Mangkurat", tahun: "2020", kategori: "Kegiatan" },
+  { file: "ayo-mengabdi-lombok", judul: "Peserta Ayo Mengabdi Lombok", penerbit: "Ayo Mengabdi Lombok", tahun: "", kategori: "Kegiatan" },
+];
