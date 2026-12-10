@@ -193,3 +193,10 @@ export const dokumen = [
   { file: "semnas-hms-ulm-2021", judul: "Seminar Nasional VIII: Strategi Inovatif Pengelolaan SDA dan Penanggulangan Banjir & Kekeringan", penerbit: "Himpunan Mahasiswa Sipil FT Universitas Lambung Mangkurat", tahun: "2021", kategori: "Seminar" },
   { file: "tips-public-speaking-2020", judul: "Webinar Nasional Tips Public Speaking & Emotional Management", penerbit: "Yayasan Arah Pemuda Indonesia", tahun: "2020", kategori: "Seminar" },
 ];
+
+/**
+ * Analitik pengunjung GoatCounter (tanpa cookie, tanpa data pribadi).
+ * Isi dengan kode situs dari akun GoatCounter, misal "agungmotik"
+ * untuk dasbor https://agungmotik.goatcounter.com. Kosongkan ("") untuk mematikan.
+ */
+export const goatcounterKode = "";
