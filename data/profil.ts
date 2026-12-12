@@ -199,4 +199,4 @@ export const dokumen = [
  * Isi dengan kode situs dari akun GoatCounter, misal "agungmotik"
  * untuk dasbor https://agungmotik.goatcounter.com. Kosongkan ("") untuk mematikan.
  */
-export const goatcounterKode = "";
+export const goatcounterKode = "agungmotik";
